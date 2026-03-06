@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.2.11408.102 d18.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{9FDEB207-C3C6-4A60-A8A4-C1B418ED4CED}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "UserService", "UserService", "{CAE53D9F-A256-40D8-8D18-A00F3185D866}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "RoleService", "RoleService", "{E014BB94-DD54-40E3-A72A-FA592AA0A649}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserService.Api", "UserService.Api\UserService.Api.csproj", "{8B359FA4-930A-4853-8D7E-CE54A624CCF8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoleService.Api", "RoleService.Api\RoleService.Api.csproj", "{6548CA1F-601E-41F1-AE3B-5E5CAF8D1CDE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8B359FA4-930A-4853-8D7E-CE54A624CCF8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B359FA4-930A-4853-8D7E-CE54A624CCF8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B359FA4-930A-4853-8D7E-CE54A624CCF8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B359FA4-930A-4853-8D7E-CE54A624CCF8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6548CA1F-601E-41F1-AE3B-5E5CAF8D1CDE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6548CA1F-601E-41F1-AE3B-5E5CAF8D1CDE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6548CA1F-601E-41F1-AE3B-5E5CAF8D1CDE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6548CA1F-601E-41F1-AE3B-5E5CAF8D1CDE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{CAE53D9F-A256-40D8-8D18-A00F3185D866} = {9FDEB207-C3C6-4A60-A8A4-C1B418ED4CED}
+		{E014BB94-DD54-40E3-A72A-FA592AA0A649} = {9FDEB207-C3C6-4A60-A8A4-C1B418ED4CED}
+		{8B359FA4-930A-4853-8D7E-CE54A624CCF8} = {CAE53D9F-A256-40D8-8D18-A00F3185D866}
+		{6548CA1F-601E-41F1-AE3B-5E5CAF8D1CDE} = {E014BB94-DD54-40E3-A72A-FA592AA0A649}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {77727005-5BBB-4B01-AC4D-7354FF9ECC79}
+	EndGlobalSection
+EndGlobal

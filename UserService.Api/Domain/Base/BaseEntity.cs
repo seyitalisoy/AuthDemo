@@ -1,0 +1,7 @@
+﻿namespace UserService.Api.Domain.Base
+{
+    public class BaseEntity
+    {
+        public int Id { get; set; }
+    }
+}
